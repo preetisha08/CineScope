@@ -1,0 +1,28 @@
+.search-page {
+  min-height: 100vh;
+  padding: 120px 35px 50px;
+  background: #08080d;
+}
+
+.search-page h1 {
+  font-size: 2.4rem;
+}
+
+.search-query {
+  color: #b5b5b5;
+  margin: 10px 0 35px;
+  font-size: 1rem;
+}
+
+.search-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.search-status {
+  text-align: center;
+  font-size: 1.3rem;
+  margin-top: 80px;
+  color: #d5d5d5;
+}

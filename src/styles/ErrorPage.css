@@ -1,0 +1,51 @@
+.error-page {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  background: #08080d;
+
+  text-align: center;
+
+  padding: 20px;
+}
+
+.error-page h1 {
+  font-size: 7rem;
+
+  color: #ff4d6d;
+}
+
+.error-page h2 {
+  margin-top: 10px;
+
+  font-size: 2rem;
+}
+
+.error-page p {
+  margin: 20px 0;
+
+  color: #aaa;
+}
+
+.home-btn {
+  padding: 12px 28px;
+
+  border-radius: 30px;
+
+  text-decoration: none;
+
+  background: linear-gradient(135deg, #ff4d6d, #c77dff);
+
+  color: white;
+
+  transition: 0.3s;
+}
+
+.home-btn:hover {
+  transform: translateY(-2px);
+}

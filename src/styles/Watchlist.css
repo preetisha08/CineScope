@@ -1,0 +1,27 @@
+.watchlist-page {
+  min-height: 100vh;
+
+  padding: 120px 35px 50px;
+
+  background: #08080d;
+}
+
+.watchlist-page h1 {
+  font-size: 2.5rem;
+
+  margin-bottom: 40px;
+}
+
+.watchlist-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+
+  gap: 30px;
+}
+
+.empty-watchlist {
+  color: #aaa;
+
+  font-size: 1.2rem;
+}

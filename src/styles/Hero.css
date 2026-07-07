@@ -1,0 +1,48 @@
+.hero {
+  position: relative;
+  height: 82vh;
+
+  display: flex;
+  align-items: flex-end;
+
+  padding: 60px;
+
+  background-size: cover;
+  background-position: center;
+
+  border-radius: 0 0 35px 35px;
+
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to top,
+    rgba(8, 8, 13, 0.95),
+    rgba(8, 8, 13, 0.25)
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 700px;
+}
+
+.hero-content h1 {
+  font-size: 4rem;
+}
+
+.hero-content p {
+  margin: 20px 0;
+
+  line-height: 1.8;
+
+  color: #ddd;
+}

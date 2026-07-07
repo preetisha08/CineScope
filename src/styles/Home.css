@@ -1,0 +1,30 @@
+.home {
+  min-height: 100vh;
+
+  padding-top: 75px;
+  padding-bottom: 25px;
+
+  background:
+    radial-gradient(circle at top, rgba(199, 125, 255, 0.15), transparent 35%),
+    radial-gradient(
+      circle at bottom right,
+      rgba(255, 77, 109, 0.12),
+      transparent 30%
+    ),
+    #08080d;
+}
+
+.home-title {
+  font-size: 2rem;
+  margin: 45px 35px 25px;
+}
+
+.movie-grid {
+  padding: 0 35px;
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+
+  gap: 30px;
+}

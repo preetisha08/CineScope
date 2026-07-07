@@ -1,0 +1,23 @@
+.cast-card {
+  flex: 0 0 140px;
+  text-align: center;
+}
+
+.cast-card img {
+  width: 140px;
+  height: 190px;
+
+  object-fit: cover;
+
+  border-radius: 15px;
+}
+
+.cast-card h4 {
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+
+.cast-card p {
+  color: #aaa;
+  font-size: 0.85rem;
+}
